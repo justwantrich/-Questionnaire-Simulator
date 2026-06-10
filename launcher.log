@@ -1,0 +1,15 @@
+================================================== 
+Survey Simulator launcher started at 2026/06/10 周三 13:40:41.12 
+Working directory: D:\PhD_researcher\Phd\调查问卷模拟器 
+2026-06-10 13:40:47.902 Uvicorn server started on 0.0.0.0:8501
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8501
+  Network URL: http://192.168.100.7:8501
+
+2026-06-10 13:40:57.244 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.

@@ -1,0 +1,9 @@
+[browser]
+gatherUsageStats = false
+
+[server]
+headless = false
+showEmailPrompt = false
+
+[theme]
+base = "light"
